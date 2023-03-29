@@ -1,8 +1,13 @@
 # Welcome to the EurekaServer wiki!
 
-Eureka Server is service discovery for your microservices, where all client applications can register by themselves and other microservices look up the Eureka Server to get independent microservices to get the job complete.
+Eureka Server is implementation of service discovery pattern, where all client applications can register by themselves and other microservices look up the Eureka Server to get independent microservices to get the job complete.
 
 Eureka Server is also known as Discovery Server and it contains all the information about client microservices running on which IP address and port.
+
+The @EnableEurekaServer annotation is used to make your Spring Boot application acts as a Eureka Server.
+
+# Pros:
+Another important aspect that differentiates proxy-based load balancing from load balancing using Eureka is that your application can be resilient to the outages of the load balancers, since the information regarding the available servers is cached on the client. This does require a small amount of memory, but buys better resiliency.** There is also a small decrease in latency since contacting the server directly avoids two network hops through a proxy.**
 
 # Yaml details:
 1. eureka.client.fetch-registry doesn't register itself in eureka server.
