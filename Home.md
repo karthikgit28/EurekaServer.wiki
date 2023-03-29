@@ -8,3 +8,5 @@ Eureka Server is also known as Discovery Server and it contains all the informat
 1. eureka.client.fetch-registry doesn't register itself in eureka server.
 2. eureka.client.register-with-eureka is determines if service register itself as a client in eureka server.
 
+# Port:
+http://localhost:8761/
